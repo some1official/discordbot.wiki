@@ -1,6 +1,6 @@
-### Commands Prefix
+### SOME1's Commads
 
 ***
 
-Default: `!` \n
-Example: `!help`
+- Default Prefix: `!`
+- Example: `!help`
