@@ -1,1 +1,6 @@
-This are the commands.
+## Commands Prefix
+
+***
+
+Default: `!`
+Example: `!help`
