@@ -2,5 +2,5 @@
 
 ***
 
-Default: `!`
+Default: `!` \n
 Example: `!help`
