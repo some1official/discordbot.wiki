@@ -1,6 +1,8 @@
-### SOME1's Commads
+### Commands Prefix
 
 ***
 
 - Default Prefix: `!`
 - Example: `!help`
+
+## Moderation
